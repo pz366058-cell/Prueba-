@@ -1,0 +1,10 @@
+[
+  {
+    "modid": "aimassist",
+    "name": "Aim Assist",
+    "description": "Soft aim assist with distance zones, shake, menu toggle, friends and focus lock for Forge 1.8.9",
+    "version": "${version}",
+    "mcversion": "${mcversion}",
+    "authorList": ["Example"]
+  }
+]
