@@ -205,7 +205,7 @@ public class AimAssistModule {
             }
         }
 
-        List<Entity> candidates = mc.theWorld.loadedEntitiesWithinAABBExcludingEntity(
+        List<Entity> candidates = mc.theWorld.getEntitiesWithinAABBExcludingEntity(
                 mc.thePlayer,
                 mc.thePlayer.getEntityBoundingBox().expand(AimConfig.range, AimConfig.range, AimConfig.range)
         );
